@@ -1,431 +1,48 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://rpc.elyscan.live; base-uri 'self'; form-action 'self'; object-src 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>ELYSIUM PUNKS: 9,999 Punks Made It To Paradise</title>
-<meta name="description" content="9,999 pixel punks on the Elysium chain, each one generated from an on-chain seed. Whitelist is open, 1,000 guaranteed spots, public mint $3.50, reveal 24 hours after mint.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ELYSIUM PUNKS">
-<meta property="og:title" content="ELYSIUM PUNKS: 9,999 Punks Made It To Paradise">
-<meta property="og:description" content="Every face is picked by an on-chain seed: skin, hair, gold tooth, maybe a halo. 9,999 punks on the Elysium chain. Whitelist is open, 1,000 guaranteed spots, public mint $3.50, reveal in 24 hours.">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ElysiumPunk · A Punk City Changes Daily</title><meta name="description" content="Solana Punk NFTs evolving with daily district energy. $EPUNK via Orynth, holders mint free WL on OpenSea.">
+<meta property="og:title" content="ElysiumPunk · A Punk City Changes Daily"><meta property="og:description" content="Solana Punk NFTs evolving with daily district energy. $EPUNK via Orynth, holders mint free WL on OpenSea.">
+<meta property="og:image" content="https://elysiumpunk.fun/img/og.png?v=1">
 <meta property="og:url" content="https://elysiumpunk.fun/">
-<meta property="og:image" content="https://elysiumpunk.fun/img/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ELYSIUM PUNKS: 9,999 Punks Made It To Paradise">
-<meta name="twitter:description" content="Every face is picked by an on-chain seed: skin, hair, gold tooth, maybe a halo. 9,999 punks on the Elysium chain. Whitelist is open, 1,000 guaranteed spots, public mint $3.50, reveal in 24 hours.">
-<meta name="twitter:image" content="https://elysiumpunk.fun/img/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
-<link rel="icon" type="image/png" sizes="128x128" href="img/logo.png">
-<link rel="icon" type="image/svg+xml" href="img/logo.svg">
-</head>
-<body>
-
-<header>
-  <div class="header-in">
-    <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="" width="30" height="30">ELYSIUM <em>PUNKS</em></a>
-    <nav class="mainnav" aria-label="Main">
-      <a href="#paradise">Paradise</a>
-      <a href="#status">Status</a>
-      <a href="#types">Types</a>
-      <a href="#seedlab">Seed Machine</a>
-      <a href="#how">Mint</a>
-      <a href="#epunk">$EPUNK</a>
-      <a href="#whitelist">Whitelist</a>
-      <a href="#faq">FAQ</a>
-      <a href="docs.html">Docs</a>
-      <a href="https://x.com/elysiumpunkHQ" target="_blank" rel="noopener noreferrer">X @elysiumpunkHQ</a>
-    </nav>
-    <button class="btn small ink head-act" id="connectBtn" type="button">Connect Wallet</button>
-  </div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-</header>
-
-<div class="hero">
-  <div class="hero-pixels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="wrap">
-    <span class="kicker hi" style="--d:0ms">On the Elysium chain · Gas in HYPE</span>
-    <h1><span class="h-line hi" style="--d:90ms">9,999 punks</span><span class="h-line hi" style="--d:180ms">made it to</span><span class="h-line hi" style="--d:270ms"><span class="gold">paradise.</span></span></h1>
-    <p class="sub hi" style="--d:390ms">Every punk starts as a number. At mint, an on-chain seed builds the face: skin, hair, gold tooth, maybe a halo. You don't get to pick. Neither do we.</p>
-    <div class="hero-trio">
-      <figure class="hero-face d1 hi" style="--d:500ms">
-        <img src="img/punk-700-blessed.png" alt="Blessed punk sample face">
-        <figcaption><span class="tchip">Blessed</span></figcaption>
-      </figure>
-      <figure class="hero-face center d2 hi" style="--d:580ms">
-        <img src="img/punk-970-saint.png" alt="Saint punk sample face">
-        <figcaption><span class="tchip">Saint</span></figcaption>
-      </figure>
-      <figure class="hero-face d3 hi" style="--d:660ms">
-        <img src="img/punk-3-mortal.png" alt="Mortal punk sample face">
-        <figcaption><span class="tchip">Mortal</span></figcaption>
-      </figure>
-      <span class="mnote mnote-hero" aria-hidden="true">seed picks the face. nobody at the studio does.</span>
-    </div>
-    <div class="hero-cta hi" style="--d:780ms">
-      <a class="btn gold" href="whitelist.html">Join the whitelist</a>
-      <button class="btn" id="mintBtn" type="button">Mint a punk</button>
-      <a class="btn red" href="#types">Meet the types</a>
-      <a class="btn" href="https://twitter.com/intent/tweet?text=ELYSIUM%20PUNKS%3A%209%2C999%20pixel%20punks%20made%20it%20to%20paradise.%20Whitelist%20is%20open%2C%201%2C000%20guaranteed%20spots%2C%20mint%20on%20the%20Elysium%20chain.&amp;url=https%3A%2F%2Felysiumpunk.fun" target="_blank" rel="noopener noreferrer">Share on X</a>
-    </div>
-  </div>
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track" id="marqueeTrack"></div>
-  </div>
-</div>
-
-<div class="stats">
-  <div class="stats-in">
-    <div class="stat"><b data-count="9999">9,999</b><span>Punks</span></div>
-    <div class="stat"><b>3</b><span>Types</span></div>
-    <div class="stat"><b data-count="1000">1,000</b><span>Whitelist spots</span></div>
-    <div class="stat"><b>24H</b><span>Reveal after mint</span></div>
-  </div>
-</div>
-
-<section class="parade" aria-label="Faces in motion">
-  <div class="parade-head"><span class="ph-l">Faces in motion</span><span class="ph-r">Twenty samples. The other 9,979 are still in the dark.</span></div>
-  <div class="prow"><div class="ptrack"><figure class="ptile"><img src="img/punk-1-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-2-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-3-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-4-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-5-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-6-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-7-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-8-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-11-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-12-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-1-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-2-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-3-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-4-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-5-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-6-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-7-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-8-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-11-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-12-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure></div></div>
-  <div class="prow rev"><div class="ptrack"><figure class="ptile"><img src="img/punk-700-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile"><img src="img/punk-13-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-970-saint.png" alt="" loading="lazy"><figcaption>Saint</figcaption></figure><figure class="ptile"><img src="img/punk-14-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-701-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile"><img src="img/punk-15-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-16-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-702-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile"><img src="img/punk-17-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile"><img src="img/punk-18-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-700-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-13-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-970-saint.png" alt="" loading="lazy"><figcaption>Saint</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-14-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-701-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-15-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-16-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-702-blessed.png" alt="" loading="lazy"><figcaption>Blessed</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-17-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure><figure class="ptile" aria-hidden="true"><img src="img/punk-18-mortal.png" alt="" loading="lazy"><figcaption>Mortal</figcaption></figure></div></div>
-</section>
-
-<section class="blk" id="paradise">
-  <div class="wrap">
-    <p class="sec-tag">01 · Paradise</p>
-    <h2>Street punks.<br><span class="gold">Golden fields.</span></h2>
-    <p class="lede">The story goes like this: the punks died, and the paperwork sent them somewhere sunny. The Elysian fields didn't fix them. Same mohawks, same attitude, just better weather. There are 9,999 of them, each one generated from an on-chain seed, and no two came out the same.</p>
-    <div class="cols rv">
-      <div class="traitbox">
-        <h3>From the street</h3>
-        <p>Stuff they were already wearing when they showed up.</p>
-        <div class="chips">
-          <span class="chip">Mohawk</span>
-          <span class="chip">Gold tooth</span>
-          <span class="chip">Cigarette</span>
-          <span class="chip">Shades</span>
-          <span class="chip">Gold chain</span>
-          <span class="chip">Earring</span>
-          <span class="chip">Beard</span>
-          <span class="chip">Cap</span>
-        </div>
-      </div>
-      <div class="traitbox dark">
-        <h3>From paradise</h3>
-        <p>What the fields added once they got in.</p>
-        <div class="chips">
-          <span class="chip">Halo</span>
-          <span class="chip">Laurel</span>
-          <span class="chip">Golden skin</span>
-          <span class="chip">Gold fields</span>
-          <span class="chip">Marble light</span>
-          <span class="chip">Paradise sky</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="blk alt" id="status">
-  <div class="wrap">
-    <p class="sec-tag">02 · Status board</p>
-    <h2>Where things<br><span class="gold">stand.</span></h2>
-    <p class="lede">We don't do fake countdowns. This board changes when something real changes, and X hears about it first.</p>
-    <div class="statusgrid rv">
-      <article class="statuscard">
-        <span class="status-pill">Today</span>
-        <span class="s-label">Elysium mainnet</span>
-        <span class="s-value">Launching today</span>
-        <p>Monday 9 November 2026. Chain first. The punk contracts get deployed here once it's running.</p>
-      </article>
-      <article class="statuscard">
-        <span class="status-pill">Open</span>
-        <span class="s-label">Whitelist</span>
-        <span class="s-value">Open now, GTD list</span>
-        <p>1,000 spots, one free mint each. The free mint carries a flat $0.19 commission in the Elysium native token, which is how we keep the bots honest. Registration is open now on the whitelist page, first come first served.</p>
-      </article>
-      <article class="statuscard">
-        <span class="status-pill">Live</span>
-        <span class="s-label">Mint</span>
-        <span class="s-value">Public mint is open</span>
-        <p>Mint from this page with your wallet: $3.50 a punk in the chain's native token (HYPE), plus gas. Your face reveals 24 hours after you mint.</p>
-      </article>
-      <article class="statuscard">
-        <span class="status-pill">24H</span>
-        <span class="s-label">Reveal</span>
-        <span class="s-value">24 hours after mint</span>
-        <p>Mint first, look later. Every face stays hidden for exactly 24 hours, then the whole batch shows at once.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="blk" id="types">
-  <div class="wrap">
-    <span class="ghost-type" aria-hidden="true">PUNKS</span>
-    <p class="sec-tag">03 · Types</p>
-    <h2>Three ways<br>to arrive.</h2>
-    <p class="lede">You don't choose a type. Your seed carries one, it locks in the moment you mint, and you find out which one you got 24 hours later, at reveal.</p>
-    <div class="typegrid rv">
-      <span class="mnote mnote-saint" aria-hidden="true">gold skin. roughly 3 in 100.</span>
-      <article class="typecard">
-        <img src="img/punk-3-mortal.png" alt="Mortal punk sample face">
-        <div class="tc-in">
-          <h3>Mortal</h3>
-          <span class="pct">About 70% of the collection</span>
-          <p>Showed up exactly as they were. Human skin, no halo, no laurel, no special treatment. Most punks land here.</p>
-        </div>
-      </article>
-      <article class="typecard">
-        <img src="img/punk-700-blessed.png" alt="Blessed punk sample face">
-        <div class="tc-in">
-          <h3>Blessed</h3>
-          <span class="pct">About 27% of the collection</span>
-          <p>Something noticed them on the way in. These are the ones wearing a halo or a laurel.</p>
-        </div>
-      </article>
-      <article class="typecard saint">
-        <img src="img/punk-970-saint.png" alt="Saint punk sample face">
-        <div class="tc-in">
-          <h3>Saint</h3>
-          <span class="pct">About 3% of the collection</span>
-          <p>Golden skin and a halo, the full treatment. About 3 in every 100 seeds land here, so if yours does, yeah, it's a big deal.</p>
-        </div>
-      </article>
-    </div>
-
-    <p class="sec-tag gal-head">Sample faces</p>
-    <div class="gal-filters" role="group" aria-label="Filter sample faces">
-      <button class="fchip on" type="button" data-filter="all">All</button>
-      <button class="fchip" type="button" data-filter="mortal">Mortal</button>
-      <button class="fchip" type="button" data-filter="blessed">Blessed</button>
-      <button class="fchip" type="button" data-filter="saint">Saint</button>
-    </div>
-    <div class="gallery rv">
-      <figure class="saint" data-type="saint" tabindex="0" role="button" aria-label="View Saint sample face"><img src="img/punk-970-saint.png" alt="Saint punk sample face" loading="lazy"><figcaption>Saint<span class="g-dot"></span></figcaption></figure>
-      <figure class="blessed" data-type="blessed" tabindex="0" role="button" aria-label="View Blessed sample face"><img src="img/punk-700-blessed.png" alt="Blessed punk sample face" loading="lazy"><figcaption>Blessed<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-1-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure class="blessed" data-type="blessed" tabindex="0" role="button" aria-label="View Blessed sample face"><img src="img/punk-701-blessed.png" alt="Blessed punk sample face" loading="lazy"><figcaption>Blessed<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-2-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-3-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure class="blessed" data-type="blessed" tabindex="0" role="button" aria-label="View Blessed sample face"><img src="img/punk-702-blessed.png" alt="Blessed punk sample face" loading="lazy"><figcaption>Blessed<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-4-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-5-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-6-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-7-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-      <figure data-type="mortal" tabindex="0" role="button" aria-label="View Mortal sample face"><img src="img/punk-8-mortal.png" alt="Mortal punk sample face" loading="lazy"><figcaption>Mortal<span class="g-dot"></span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<div class="textband-clip" aria-hidden="true">
-  <div class="textband">
-    <div class="textband-track"><span>MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · </span><span>MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · MORTAL 70 · BLESSED 27 · SAINT 3 · ONE SEED, ONE FACE · </span></div>
-  </div>
-</div>
-
-
-<section class="blk" id="seedlab">
-  <div class="wrap">
-    <p class="sec-tag">04 · Seed Machine</p>
-    <h2>Seed decides.<br><span class="gold">Watch it happen.</span></h2>
-    <p class="lede">This is the collection's own generator, running live in your browser, the same code path the contract uses at mint. Type any number and it draws the punk that seed produces. Roll 970 and you get the Saint from our homepage. Roll long enough at 3 in 100 odds and you will meet one by accident. At mint, the only difference is the seed comes from the chain, and nobody gets to choose it.</p>
-    <div class="seedlab">
-      <div class="sl-stage" id="slStage">
-        <canvas id="seedCanvas" width="480" height="480" aria-label="Generated punk face"></canvas>
-        <div class="sl-saint" id="slSaint" hidden>SAINT ROLLED · 3 IN 100</div>
-      </div>
-      <div class="sl-panel">
-        <div class="sl-read">
-          <div class="sl-chip"><span>Seed</span><b id="slSeed">970</b></div>
-          <div class="sl-chip"><span>Seed mod 1000</span><b id="slRoll">970</b></div>
-          <div class="sl-chip goldchip"><span>Type</span><b id="slType">Saint</b></div>
-        </div>
-        <p class="sl-traits" id="slTraits">Gold skin · Halo · Gold chain</p>
-        <div class="sl-controls">
-          <input type="number" id="seedInput" placeholder="Type a seed, any number" min="0" step="1">
-          <button class="btn ink" id="seedGo" type="button">Draw it</button>
-          <button class="btn gold" id="rollBtn" type="button">Roll a random seed</button>
-        </div>
-        <p class="sl-count">Rolled this visit: <b id="slCount">0</b> · Saints found: <b id="slSaints">0</b></p>
-        <p class="hint">Under 700 on the roll: Mortal. 700 to 969: Blessed. 970 and up: Saint. The machine has no favourites and neither does the contract.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="blk alt" id="how">
-  <div class="wrap">
-    <p class="sec-tag">05 · How mint works</p>
-    <h2>Three steps<br><span class="gold">to paradise.</span></h2>
-    <p class="lede">You mint here. This page, this wallet button, nowhere else. If you find a mint page for this collection on some other site, it's a scam and it's not ours.</p>
-    <div class="steps rv">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Connect your wallet</h3>
-        <p>Any normal EVM wallet works. Connect it here, switch to the Elysium chain, keep some HYPE around for gas.</p>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>Mint your punk</h3>
-        <p>On the whitelist? Your punk is free, plus a flat $0.19 commission in the Elysium native token. That fee exists for one reason: bots hate paying it 10,000 times. Everyone else pays $3.50 a punk in the same native token.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>Reveal and trade</h3>
-        <p>You wait a day. Your punk reveals exactly 24 hours after you mint, and after that it can change hands on OpenSea.</p>
-      </div>
-    </div>
-    <div class="step rv" id="mintPanel" style="margin-top:26px">
-      <h3>Public mint is live</h3>
-      <p id="mintCount">Reading the chain…</p>
-      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0">
-        <button class="btn small ink" id="qtyMinus" type="button" aria-label="One fewer">−</button>
-        <b id="qtyVal" style="font-size:24px;min-width:38px;text-align:center">1</b>
-        <button class="btn small ink" id="qtyPlus" type="button" aria-label="One more">+</button>
-        <span id="mintTotal"></span>
-      </div>
-      <button class="btn gold" id="mintGo" type="button">Connect and mint</button>
-      <p id="mintStatus" style="font-family:'Space Mono',monospace;font-size:13px;margin-top:14px"></p>
-    </div>
-  </div>
-</section>
-
-<section class="blk" id="epunk">
-    <p class="sec-tag">06 · $EPUNK</p>
-    <h2>Paradise has a market now.</h2>
-    <p class="lede">$EPUNK, the token of the collection, is live on Montra Markets. The whole supply sits in one locked pool, trading since its first block. No owner, no minting, no presale, no allocation.</p>
-    <div class="row3">
-      <div class="step"><h3>Supply</h3><p class="amt">1,000,000,000</p><p>Fixed at launch. It can only fall.</p></div>
-      <div class="step"><h3>Pool</h3><p class="amt">Uniswap v4</p><p>Seeded in full on Montra. Liquidity locked.</p></div>
-      <div class="step"><h3>Contract</h3><p class="amt">0x4F06…4C4E</p><p>Elysium chain. Verify before you trade.</p></div>
-    </div>
-    <p class="fine">Full address: 0x4F06456D3878B47ea775AcF1F9DFE9Ecb7054c4e</p>
-    <p><a class="btn" href="https://montramarkets.xyz/token/0x4f06456d3878b47ea775acf1f9dfe9ecb7054c4e" target="_blank" rel="noopener">Trade $EPUNK on Montra</a></p>
-  </section>
-
-<section class="blk" id="whitelist">
-  <div class="wrap">
-    <p class="sec-tag">07 · Whitelist</p>
-    <h2>Whitelist is<br><span class="gold">open.</span></h2>
-    <p class="lede">There are 1,000 spots and each one is good for exactly one free punk. Registration is open, and the sign-up form lives on the whitelist page. First 1,000 verified entries are guaranteed a spot. The process is short: give us your EVM address, do three things on X (follow, repost, comment), then come back and confirm on this site. One catch, if you can call it that: the free mint still charges a flat $0.19 commission in the Elysium native token. For a person that's nothing. For a bot farm it's a bar tab.</p>
-    <span class="mnote mnote-wl" aria-hidden="true">1,000 spots. when they are gone, they are gone.</span>
-    <div class="wl-cta rv">
-      <a class="btn gold" href="whitelist.html">Register now</a>
-      <span class="wl-note">1,000 guaranteed (GTD) spots · Free mint: 1 per whitelist wallet · $0.19 commission applies</span>
-    </div>
-  </div>
-</section>
-
-<section class="blk alt" id="faq">
-  <div class="wrap">
-    <p class="sec-tag">08 · Questions</p>
-    <h2>Questions from<br>the afterlife.</h2>
-    <div class="faq rv">
-            <details>
-        <summary>What is $EPUNK, and how do I get it?</summary>
-        <p>$EPUNK is the token of this collection, launched on Montra Markets on the Elysium chain. Its whole supply of 1,000,000,000 sits in one locked Uniswap v4 pool. There is no owner and no minting, and there was no presale or allocation. You get it by trading in the pool: montramarkets.xyz/token/0x4f06456d3878b47ea775acf1f9dfe9ecb7054c4e</p>
-      </details>
-<details>
-        <summary>When does mint open? <span class="plus">+</span></summary>
-        <p class="a">Once the Elysium mainnet is up and the contracts are deployed. We haven't published a date yet, on purpose. When there is one, it goes on X and on this page first, and the mint button here wakes up. Until then it just sits there saying "opens soon", because it is.</p>
-      </details>
-      <details>
-        <summary>What does a punk cost? <span class="plus">+</span></summary>
-        <p class="a">Whitelist? Free. Well, nearly: there's a flat $0.19 commission in the Elysium native token on the free mint, and yes, it's there to annoy bots. Public mint is $3.50 a punk in the same token. Either way you also pay gas, and gas on Elysium is HYPE.</p>
-      </details>
-      <details>
-        <summary>How does the whitelist work? <span class="plus">+</span></summary>
-        <p class="a">It's open. You send us your EVM address on the whitelist page, you follow, repost and comment on X, then you confirm back on the site form and get a confirmation code. 1,000 spots total, and the first 1,000 verified entries are guaranteed.</p>
-      </details>
-      <details>
-        <summary>When is the reveal? <span class="plus">+</span></summary>
-        <p class="a">24 hours after you mint, to the minute. Your punk hides until then. Everybody's does. Then all the faces and types show up at once.</p>
-      </details>
-      <details>
-        <summary>Where can I trade after mint? <span class="plus">+</span></summary>
-        <p class="a">OpenSea. Once the reveal lands, the collection goes up there for secondary trading. Minting only ever happens here, though.</p>
-      </details>
-      <details>
-        <summary>Which chain is this on? <span class="plus">+</span></summary>
-        <p class="a">Elysium. It's the Kinetiq L2 built on Hyperliquid. You mint from a normal EVM wallet connected to this site, and gas is paid in HYPE.</p>
-      </details>
-      <details>
-        <summary>How many can I mint in public sale? <span class="plus">+</span></summary>
-        <p class="a">We haven't set the public limit yet. It gets announced with the mint date. The whitelist side is fixed, though: 1 free mint per wallet, no exceptions.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo"><img class="logo-mark" src="img/logo.svg" alt="" width="34" height="34">ELYSIUM <em>PUNKS</em></div>
-        <p class="foot-tag">9,999 pixel punks who wound up in paradise.</p>
-        <p class="foot-line">You mint here. You trade on OpenSea.<br>elysiumpunk.fun</p>
-      </div>
-      <nav class="foot-cols" aria-label="Footer">
-        <div class="foot-col">
-          <h5>Collection</h5>
-          <a href="#paradise">Paradise</a>
-          <a href="#types">Types</a>
-          <a href="docs.html">Docs</a>
-          <a href="#faq">FAQ</a>
-        </div>
-        <div class="foot-col">
-          <h5>Project</h5>
-          <a href="whitelist.html">Whitelist status</a>
-          <a href="cookies.html">Cookie Policy</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms of Service</a>
-          <a href="disclaimer.html">Disclaimer</a>
-        </div>
-        <div class="foot-col">
-          <h5>Chain</h5>
-          <span>Elysium chain</span>
-          <span>Gas in HYPE</span>
-          <span>Market on OpenSea</span>
-        </div>
-      </nav>
-    </div>
-    <div class="foot-bar">
-      <span>Copyright 2026 ELYSIUM PUNKS. All rights reserved.</span>
-      <span>Not affiliated with CryptoPunks or Larva Labs.</span>
-      <button class="to-top" id="toTop" type="button">Back to top</button>
-    </div>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbType">
-  <div class="lb-backdrop" id="lbBackdrop"></div>
-  <figure class="lb-card">
-    <button class="lb-close" id="lbClose" type="button" aria-label="Close">&times;</button>
-    <img id="lbImg" src="" alt="">
-    <figcaption>
-      <span class="lb-type" id="lbType">Mortal</span>
-      <span class="lb-share" id="lbShare">About 70% of the collection</span>
-      <p class="lb-desc" id="lbDesc"></p>
-      <span class="lb-seed" id="lbSeed">Sample face</span>
-    </figcaption>
-  </figure>
-</div>
-
-<div class="cookiebar" id="cookieBar" role="dialog" aria-label="Cookie consent">
-  <h4>Cookies in paradise</h4>
-  <p>We save exactly one thing in your browser: a note that remembers whether you pressed Accept or Decline, so we don't ask you every visit. No ad trackers, no analytics. Fonts load from Google Fonts, which means Google can see your IP address on the way in. Full story in the <a href="cookies.html">Cookie Policy</a>.</p>
-  <div class="cb-btns">
-    <button class="btn gold" id="cookieAccept" type="button">Accept</button>
-    <button class="btn ghost" id="cookieDecline" type="button">Decline</button>
-  </div>
-</div>
-<script src="app.js?v=6"></script>
-<script src="seedlab.js?v=1"></script>
-<script src="mint.js?v=1"></script>
-</body>
-</html>
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@elysiumpunkHQ">
+<link rel="icon" href="/img/favicon.png?v=1"><link rel="stylesheet" href="/css/style.css?v=1"></head><body><div class="progress" id="progress"></div><header class="top"><a class="brand" href="/">
+<img src="/img/logo.png?v=1" width="48" height="48" alt="ElysiumPunk logo">
+<span class="bname">ELYSIUM<em>PUNK</em><small>SOLANA · OPENSEA</small></span></a>
+<nav class="desk"><a href="/" class="on">Home</a><a href="/punks" class="">Punks</a><a href="/districts" class="">Districts</a><a href="/census" class="">Census</a><a href="/registry" class="">Registry</a><a href="/tokenomics" class="">Tokenomics</a><a href="/whitepaper" class="">Whitepaper</a><a href="/docs" class="">Docs</a><a href="/swap" class="">Swap</a><a href="/about" class="">About</a></nav><a class="btn yel sm deskbtn" href="/punks">Mint Soon</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header><div class="panel" id="panel"><a href="/"><span>01</span>Home</a><a href="/punks"><span>02</span>Punks</a><a href="/districts"><span>03</span>Districts</a><a href="/census"><span>04</span>Census</a><a href="/registry"><span>05</span>Registry</a><a href="/tokenomics"><span>06</span>Tokenomics</a><a href="/whitepaper"><span>07</span>Whitepaper</a><a href="/docs"><span>08</span>Docs</a><a href="/swap"><span>09</span>Swap</a><a href="/about"><span>10</span>About</a><a class="btn yel" href="/punks">Mint Soon</a></div><main>
+<div class="hero"><div class="wrap"><p class="kicker">Solana NFT · OpenSea Mint · $EPUNK via Orynth</p>
+<h1>A PUNK CITY<br><span>CHANGES DAILY.</span></h1>
+<p class="lead">One city. One night. One Punk. Districts light up every day, Punk NFTs evolve with city energy, token holders mint free.</p>
+<div class="cta"><a class="btn yel" href="/punks">Meet Punks</a><a class="btn cyan" href="/districts">Explore Districts</a><a class="btn" href="/tokenomics">$EPUNK Plan</a></div></div>
+<div class="heroimg"><img src="/img/hero.jpg?v=1" width="1600" height="490" alt="ElysiumPunk psychedelic city artwork with Punk characters"></div></div>
+<div class="stats"><div class="stat"><b>DAILY</b><span>District seal</span></div><div class="stat"><b>0</b><span>Minted</span></div><div class="stat"><b>FREE WL</b><span>$EPUNK holders</span></div><div class="stat"><b>SOON</b><span>Public mint OpenSea</span></div></div>
+<section><div class="wrap"><p class="kicker">Product</p><h2>DISTRICTS ALIVE. <span>PUNKS EVOLVE.</span></h2>
+<p class="sub">ElysiumPunk is a living district map tied to Solana NFTs. Each Punk lives in a district. Daily seal measures city energy and pushes evolution.</p>
+<div class="map"><button class="zone" style="background:#ff2f96" onclick="pickZone(this,'Neon Row',82)"><h3>Neon Row</h3><p>Magenta boulevard, burning trees, bass through pavement.</p><div class="energy">ENERGY 82</div><div class="bar"><i style="width:82%"></i></div></button><button class="zone" style="background:#00e5ff" onclick="pickZone(this,'Chrome Avenue',64)"><h3>Chrome Avenue</h3><p>Cyan towers, DJ decks on rooftops, signal everywhere.</p><div class="energy">ENERGY 64</div><div class="bar"><i style="width:64%"></i></div></button><button class="zone" style="background:#14f195" onclick="pickZone(this,'Static Gardens',47)"><h3>Static Gardens</h3><p>Purple peaks, green noise, spiral sun overhead.</p><div class="energy">ENERGY 47</div><div class="bar"><i style="width:47%"></i></div></button></div><div class="out" id="zoneOut">Tap a district. Energy preview shows how loud each zone runs today.</div></div></section>
+<section class="alt"><div class="wrap"><p class="kicker">Evolution</p><h2>FOUR WAYS <span>TO GO LOUD.</span></h2>
+<p class="sub">Trait color, outfit, attitude shift as district energy stacks. Rarest Punks become city icons.</p>
+<div class="grid"><article class="card reveal"><img src="/img/class-0.jpg?v=1" width="640" height="640" alt="Street Punk Punk artwork"><div class="pad"><span class="tag">EVOLUTION 1</span><h3>Street Punk</h3><p>Fresh mohawk, loud jacket, first night in Elysium. Every Punk starts on street level.</p></div></article><article class="card reveal"><img src="/img/class-1.jpg?v=1" width="640" height="640" alt="Neon Rebel Punk artwork"><div class="pad"><span class="tag">EVOLUTION 2</span><h3>Neon Rebel</h3><p>District energy rewires color, outfit, attitude. Rebels carry city glow in every trait.</p></div></article><article class="card reveal"><img src="/img/class-2.jpg?v=1" width="640" height="640" alt="District Legend Punk artwork"><div class="pad"><span class="tag">EVOLUTION 3</span><h3>District Legend</h3><p>Loud days stack. Legends bend district mood and headline nightly seal posters.</p></div></article><article class="card reveal"><img src="/img/class-3.jpg?v=1" width="640" height="640" alt="Elysium Icon Punk artwork"><div class="pad"><span class="tag">EVOLUTION 4</span><h3>Elysium Icon</h3><p>Rarest evolution. Icons become city landmarks, UFO escorts included.</p></div></article></div></div></section>
+<section><div class="wrap"><p class="kicker">Mint Sequence</p><h2>TOKEN FIRST. <span>HOLDERS FREE.</span></h2>
+<div class="steps"><div class="step"><b>01</b><h3>$EPUNK launches</h3><p>Token launches through Orynth on Solana.</p></div>
+<div class="step"><b>02</b><h3>Snapshot</h3><p>Holder snapshot locks free WL allocation.</p></div>
+<div class="step"><b>03</b><h3>Free WL mint</h3><p>Holders mint Punks free on OpenSea.</p></div>
+<div class="step"><b>04</b><h3>Public mint</h3><p>Public mint follows on OpenSea. Price locks before mint.</p></div></div>
+<div class="tool reveal"><label for="wallet">Solana wallet checker</label>
+<div class="flex"><input id="wallet" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Solana wallet address"><button class="btn pink" onclick="checkWallet()">Check district</button></div>
+<div class="out" id="checkOut">Preview assigns a home district and evolution path from your address. Holder snapshot after $EPUNK launch decides free WL.</div></div></div></section>
+<section class="alt"><div class="wrap"><p class="kicker">Questions</p><h2>LOUD <span>ANSWERS.</span></h2><div class="faq">
+<details><summary>Where does mint happen?</summary><p>Mint runs on OpenSea, Solana collection. Website never asks for a seed phrase and never runs a browser mint.</p></details>
+<details><summary>Who mints free?</summary><p>$EPUNK holders receive free WL allocation after token launch through Orynth on Solana. Threshold and allocation size lock before snapshot.</p></details>
+<details><summary>How do Punks evolve?</summary><p>Daily district seal reads city energy. Loud districts push Punks from Street Punk toward Neon Rebel, District Legend, Elysium Icon.</p></details>
+<details><summary>When does public mint open?</summary><p>Public mint follows holder WL on OpenSea. Price and schedule lock before mint and publish here plus X @elysiumpunkHQ.</p></details></div>
+<div class="cta"><button class="btn yel" onclick="copySummary()">Copy summary</button><a class="btn cyan" href="https://x.com/elysiumpunkHQ" rel="noopener">Follow @elysiumpunkHQ</a></div>
+<div class="out" id="copyOut">Share-ready summary copies in one tap.</div></div></section></main><footer><div class="fgrid">
+<div class="fbrand"><img src="/img/logo.png?v=1" width="56" height="56" alt="ElysiumPunk logo">
+<p><strong>ELYSIUMPUNK</strong><br>A punk city changes daily.</p></div>
+<div><h4>Project</h4><a href="/punks">Punks</a><a href="/districts">Districts</a><a href="/census">Census</a><a href="/registry">Registry</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="/docs">Docs</a></div>
+<div><h4>Contracts</h4><span>Token: Not Launched</span><span>Collection: Not Deployed</span><a href="/swap">Swap: Pool Soon</a><a href="https://x.com/elysiumpunkHQ" rel="noopener">X @elysiumpunkHQ</a><span>Mint venue: OpenSea</span></div></div>
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+<div class="fbar"><span>Daily District Seal</span><span>elysiumpunk.fun</span></div></footer>
+<script src="/js/app.js?v=1"></script></body></html>

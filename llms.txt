@@ -1,0 +1,8 @@
+# ElysiumPunk
+A punk city changes daily. Solana Punk NFTs evolve with daily district energy.
+Mint venue: OpenSea. Status: Mint Soon, 0 minted.
+Token: $EPUNK via Orynth on Solana, Not Launched. Holders receive free WL mint allocation after snapshot. Public mint follows on OpenSea.
+Price, WL threshold, allocation size, schedule lock before mint.
+Districts: Neon Row, Chrome Avenue, Static Gardens. Daily seal 00:00 UTC.
+Evolutions: Street Punk, Neon Rebel, District Legend, Elysium Icon.
+Site: https://elysiumpunk.fun X: https://x.com/elysiumpunkHQ

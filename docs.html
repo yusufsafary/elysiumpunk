@@ -1,170 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'; object-src 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Docs: ELYSIUM PUNKS</title>
-<meta name="description" content="ELYSIUM PUNKS collection docs: types and odds, trait system, mint rules, reveal, chain details and secondary trading on OpenSea.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ELYSIUM PUNKS">
-<meta property="og:title" content="ELYSIUM PUNKS Docs">
-<meta property="og:description" content="Types and odds, trait system, mint rules and reveal mechanics for the 9,999 pixel punks on the Elysium chain.">
-<meta property="og:url" content="https://elysiumpunk.fun/docs.html">
-<meta property="og:image" content="https://elysiumpunk.fun/img/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ELYSIUM PUNKS Docs">
-<meta name="twitter:description" content="Types and odds, trait system, mint rules and reveal mechanics for the 9,999 pixel punks on the Elysium chain.">
-<meta name="twitter:image" content="https://elysiumpunk.fun/img/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
-<link rel="icon" type="image/png" sizes="128x128" href="img/logo.png">
-<link rel="icon" type="image/svg+xml" href="img/logo.svg">
-<style>
-.doctable{width:100%;border:3px solid var(--ink);border-collapse:collapse;margin-top:26px;background:var(--cream)}
-.doctable th,.doctable td{border:2px solid var(--ink);padding:12px 14px;text-align:left;font-size:15.5px}
-.doctable th{font-family:var(--pix);text-transform:uppercase;font-size:13px;background:var(--ink);color:var(--gold2)}
-.docsec{margin-top:44px}
-.docsec p{max-width:760px;margin-top:12px}
-.docsec ul{max-width:760px;margin:12px 0 0 20px}
-.docsec li{margin-bottom:7px}
-.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:3px solid var(--ink);margin-top:26px}
-.kv div{padding:14px 16px;border:1.5px solid var(--ink)}
-.kv b{font-family:var(--pix);font-size:12px;text-transform:uppercase;letter-spacing:1px;display:block;color:var(--red)}
-.kv span{font-size:16.5px}
-@media (max-width:860px){.kv{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-
-<header>
-  <div class="header-in">
-    <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="" width="30" height="30">ELYSIUM <em>PUNKS</em></a>
-    <nav class="mainnav" aria-label="Main">
-      <a href="index.html#paradise">Paradise</a>
-      <a href="index.html#status">Status</a>
-      <a href="index.html#types">Types</a>
-      <a href="index.html#how">Mint</a>
-      <a href="whitelist.html">Whitelist</a>
-      <a href="index.html#faq">FAQ</a>
-      <a href="docs.html">Docs</a>
-      <a href="https://x.com/elysiumpunkHQ" target="_blank" rel="noopener noreferrer">X @elysiumpunkHQ</a>
-    </nav>
-    <a class="btn small ink head-act" href="index.html">Back to site</a>
-  </div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-</header>
-
-<section class="blk">
-  <div class="wrap">
-    <p class="sec-tag">Collection docs</p>
-    <h2>How paradise<br><span class="gold">works.</span></h2>
-    <p class="lede">One page with the whole picture: what a punk is, how the seed decides its type and traits, how minting works, when faces show up, and where they trade afterwards.</p>
-
-    <div class="kv">
-      <div><b>Collection</b><span>ELYSIUM PUNKS</span></div>
-      <div><b>Supply</b><span>9,999</span></div>
-      <div><b>Chain</b><span>Elysium (Kinetiq L2 on Hyperliquid)</span></div>
-      <div><b>Gas token</b><span>HYPE</span></div>
-      <div><b>Whitelist</b><span>1,000 spots, 1 free mint per wallet, $0.19 commission in the native token</span></div>
-      <div><b>Public mint</b><span>$3.50 per punk, paid in the chain native token</span></div>
-      <div><b>Reveal</b><span>Exactly 24 hours after mint</span></div>
-      <div><b>Secondary market</b><span>OpenSea</span></div>
-      <div><b>Contract</b><span>To be announced at mint</span></div>
-      <div><b>Public per wallet limit</b><span>To be announced with the mint date</span></div>
-    </div>
-
-    <div class="docsec">
-      <p class="sec-tag">Types and odds</p>
-      <p>At mint, an on-chain seed generates your punk. Type comes first, traits after. The percentages below are the odds the generator was built with, not a promise about any single mint.</p>
-      <table class="doctable">
-        <tr><th>Type</th><th>Share</th><th>Approx. count</th><th>Marks</th></tr>
-        <tr><td>Mortal</td><td>About 70%</td><td>About 7,000</td><td>Human skin, street traits only</td></tr>
-        <tr><td>Blessed</td><td>About 27%</td><td>About 2,700</td><td>Halo or laurel</td></tr>
-        <tr><td>Saint</td><td>About 3%</td><td>About 300</td><td>Golden skin and a halo</td></tr>
-      </table>
-    </div>
-
-    <div class="docsec">
-      <p class="sec-tag">Trait system</p>
-      <p>Every face is half street, half afterlife. The street side: mohawk, spikes, long hair, flat top, cap, shades, gold frame glasses, gold tooth, grin, cigarette, beard, gold earring, gold chain. The paradise side: halo, laurel, golden skin. Backgrounds split the difference: gold fields, paradise sky, street wall, neon alley, marble. Put together across 9,999 seeds, no two faces come out alike.</p>
-    </div>
-
-    <div class="docsec">
-      <p class="sec-tag">Mint rules</p>
-      <ul>
-        <li>Minting happens here, on this website. You connect a normal EVM wallet set to the Elysium chain and mint from it.</li>
-        <li>Whitelist wallets mint 1 punk free. Each free mint carries a flat $0.19 commission in the Elysium native token, charged to keep bots from farming the list. There are exactly 1,000 whitelist spots.</li>
-        <li>Registration opens with the announcement on X. You submit an EVM address, complete three tasks (follow, repost, comment), then confirm on this site and get a confirmation code.</li>
-        <li>Public mint costs $3.50 per punk in the chain's native token. Gas is paid in HYPE.</li>
-        <li>The mint date and the public per-wallet limit haven't been announced. Both will show up on X and on this page.</li>
-      </ul>
-    </div>
-
-    <div class="docsec">
-      <p class="sec-tag">Reveal</p>
-      <p>Nobody sees their face at mint, not even us. Exactly 24 hours after mint, every punk reveals in the same moment: face, type and traits, all public at once.</p>
-    </div>
-
-    <div class="docsec">
-      <p class="sec-tag">Trading</p>
-      <p>After reveal, secondary trading lives on OpenSea. Minting never happens anywhere but here. So if someone offers to sell you a mint or a whitelist spot somewhere else before the official announcement, walk away. It isn't us.</p>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo"><img class="logo-mark" src="img/logo.svg" alt="" width="34" height="34">ELYSIUM <em>PUNKS</em></div>
-        <p class="foot-tag">9,999 pixel punks who wound up in paradise.</p>
-        <p class="foot-line">You mint here. You trade on OpenSea.<br>elysiumpunk.fun</p>
-      </div>
-      <nav class="foot-cols" aria-label="Footer">
-        <div class="foot-col">
-          <h5>Collection</h5>
-          <a href="index.html#paradise">Paradise</a>
-          <a href="index.html#types">Types</a>
-          <a href="docs.html">Docs</a>
-          <a href="index.html#faq">FAQ</a>
-        </div>
-        <div class="foot-col">
-          <h5>Project</h5>
-          <a href="whitelist.html">Whitelist status</a>
-          <a href="cookies.html">Cookie Policy</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms of Service</a>
-          <a href="disclaimer.html">Disclaimer</a>
-        </div>
-        <div class="foot-col">
-          <h5>Chain</h5>
-          <span>Elysium chain</span>
-          <span>Gas in HYPE</span>
-          <span>Market on OpenSea</span>
-        </div>
-      </nav>
-    </div>
-    <div class="foot-bar">
-      <span>Copyright 2026 ELYSIUM PUNKS. All rights reserved.</span>
-      <span>Not affiliated with CryptoPunks or Larva Labs.</span>
-      <button class="to-top" id="toTop" type="button">Back to top</button>
-    </div>
-  </div>
-</footer>
-
-
-<div class="cookiebar" id="cookieBar" role="dialog" aria-label="Cookie consent">
-  <h4>Cookies in paradise</h4>
-  <p>We save exactly one thing in your browser: a note that remembers whether you pressed Accept or Decline, so we don't ask you every visit. No ad trackers, no analytics. Fonts load from Google Fonts, which means Google can see your IP address on the way in. Full story in the <a href="cookies.html">Cookie Policy</a>.</p>
-  <div class="cb-btns">
-    <button class="btn gold" id="cookieAccept" type="button">Accept</button>
-    <button class="btn ghost" id="cookieDecline" type="button">Decline</button>
-  </div>
-</div>
-<script src="app.js?v=5"></script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Docs · ElysiumPunk</title><meta name="description" content="ElysiumPunk docs for holders, minters, agents.">
+<meta property="og:title" content="Docs · ElysiumPunk"><meta property="og:description" content="ElysiumPunk docs for holders, minters, agents.">
+<meta property="og:image" content="https://elysiumpunk.fun/img/og.png?v=1">
+<meta property="og:url" content="https://elysiumpunk.fun/docs">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@elysiumpunkHQ">
+<link rel="icon" href="/img/favicon.png?v=1"><link rel="stylesheet" href="/css/style.css?v=1"></head><body><div class="progress" id="progress"></div><header class="top"><a class="brand" href="/">
+<img src="/img/logo.png?v=1" width="48" height="48" alt="ElysiumPunk logo">
+<span class="bname">ELYSIUM<em>PUNK</em><small>SOLANA · OPENSEA</small></span></a>
+<nav class="desk"><a href="/" class="">Home</a><a href="/punks" class="">Punks</a><a href="/districts" class="">Districts</a><a href="/census" class="">Census</a><a href="/registry" class="">Registry</a><a href="/tokenomics" class="">Tokenomics</a><a href="/whitepaper" class="">Whitepaper</a><a href="/docs" class="on">Docs</a><a href="/swap" class="">Swap</a><a href="/about" class="">About</a></nav><a class="btn yel sm deskbtn" href="/punks">Mint Soon</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header><div class="panel" id="panel"><a href="/"><span>01</span>Home</a><a href="/punks"><span>02</span>Punks</a><a href="/districts"><span>03</span>Districts</a><a href="/census"><span>04</span>Census</a><a href="/registry"><span>05</span>Registry</a><a href="/tokenomics"><span>06</span>Tokenomics</a><a href="/whitepaper"><span>07</span>Whitepaper</a><a href="/docs"><span>08</span>Docs</a><a href="/swap"><span>09</span>Swap</a><a href="/about"><span>10</span>About</a><a class="btn yel" href="/punks">Mint Soon</a></div><main><section><div class="wrap"><p class="kicker">Guides</p><h2><span>DOCS.</span></h2><div class="prose"><h3>Mint flow</h3><p>$EPUNK launches via Orynth on Solana. Snapshot locks holder WL. Free WL mint opens on OpenSea, public mint follows on OpenSea.</p>
+<h3>District seal</h3><p>Seal runs daily at 00:00 UTC. Energy preview on site shows district mood before first seal.</p>
+<h3>Safety</h3><p>Official links live on elysiumpunk.fun and X @elysiumpunkHQ. Never share a seed phrase. Imitation tokens and collections appear before launch; check contract status on swap page.</p>
+<h3>Agents</h3><p>Machine-readable summary lives at <a href="/llms.txt"><b>/llms.txt</b></a> and <a href="/skill.md"><b>/skill.md</b></a>.</p></div><div class="faq">
+<details><summary>Where does mint happen?</summary><p>Mint runs on OpenSea, Solana collection. Website never asks for a seed phrase and never runs a browser mint.</p></details>
+<details><summary>Who mints free?</summary><p>$EPUNK holders receive free WL allocation after token launch through Orynth on Solana. Threshold and allocation size lock before snapshot.</p></details>
+<details><summary>How do Punks evolve?</summary><p>Daily district seal reads city energy. Loud districts push Punks from Street Punk toward Neon Rebel, District Legend, Elysium Icon.</p></details>
+<details><summary>When does public mint open?</summary><p>Public mint follows holder WL on OpenSea. Price and schedule lock before mint and publish here plus X @elysiumpunkHQ.</p></details></div></div></section></main><footer><div class="fgrid">
+<div class="fbrand"><img src="/img/logo.png?v=1" width="56" height="56" alt="ElysiumPunk logo">
+<p><strong>ELYSIUMPUNK</strong><br>A punk city changes daily.</p></div>
+<div><h4>Project</h4><a href="/punks">Punks</a><a href="/districts">Districts</a><a href="/census">Census</a><a href="/registry">Registry</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a></div>
+<div><h4>Legal</h4><a href="/about">About</a><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="/docs">Docs</a></div>
+<div><h4>Contracts</h4><span>Token: Not Launched</span><span>Collection: Not Deployed</span><a href="/swap">Swap: Pool Soon</a><a href="https://x.com/elysiumpunkHQ" rel="noopener">X @elysiumpunkHQ</a><span>Mint venue: OpenSea</span></div></div>
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+<div class="fbar"><span>Daily District Seal</span><span>elysiumpunk.fun</span></div></footer>
+<script src="/js/app.js?v=1"></script></body></html>
