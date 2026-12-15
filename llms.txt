@@ -5,4 +5,4 @@ Token: $EPUNK via Orynth on Solana, Not Launched. Holders receive free WL mint a
 Price, WL threshold, allocation size, schedule lock before mint.
 Districts: Neon Row, Chrome Avenue, Static Gardens. Daily seal 00:00 UTC.
 Evolutions: Street Punk, Neon Rebel, District Legend, Elysium Icon.
-Site: https://elysiumpunk.fun X: https://x.com/elypunkSOL
+Site: https://elysiumpunk.fun X: https://x.com/elypunkSOL Orynth: https://www.orynth.dev/projects/elysiumpunk
